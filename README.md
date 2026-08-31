@@ -6,7 +6,7 @@ Principal Product Manager, and AI builder at Intuit. Currently building autonomo
 
 ---
 
-## Open source
+## Open source projects 
 
 ### PM OS — agentic toolkit with a context graph for product managers
 
