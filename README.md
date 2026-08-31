@@ -2,7 +2,7 @@
 
 Principal Product Manager, and AI builder at Intuit. Currently building autonomous tax savings agents at Intuit and multiplayer AI open source projects.
 
-[LinkedIn](https://www.linkedin.com/in/hardik-tiwari/) · [Writing](https://medium.com/@tiwari.hardik36) · [Latest article](./articles/building-domain-intelligence-loop.md) 
+[LinkedIn](https://www.linkedin.com/in/hardik-tiwari/) · [Writing](https://medium.com/@tiwari.hardik36) · 
 
 ---
 
@@ -64,17 +64,11 @@ Daily hill-climbing loop over product-detail-page copy on live stores: `observe 
 
 ## Writing
 
-### Latest — [Building Domain Intelligence Loop: How SaaS Thrives in AI](./articles/building-domain-intelligence-loop.md)
-
-31 August 2026 · [GitHub](./articles/building-domain-intelligence-loop.md) · [Medium](https://medium.com/@tiwari.hardik36/building-domain-intelligence-loop-how-saas-thrives-in-ai-64326d14a9aa) · [LinkedIn](https://www.linkedin.com/pulse/own-domain-intelligence-how-saas-thrives-ai-hardik-tiwari--y76ic/)
-
-Frontier models score 56.4% on expert accounting criteria — and 2.6% Pass^8. The SaaS moat is not the model. It is the world, the evals, and the RL loop you train inside.
-
-[Read the article →](./articles/building-domain-intelligence-loop.md)
-
----
-
 Full archive: [medium.com/@tiwari.hardik36](https://medium.com/@tiwari.hardik36)
+
+**Domain intelligence** — how SaaS thrives in AI
+
+- [Building Domain Intelligence Loop: How SaaS thrives in AI](https://medium.com/@tiwari.hardik36/building-domain-intelligence-loop-how-saas-thrives-in-ai-64326d14a9aa) · Aug 2026
 
 **PM OS series** — context systems for AI-assisted product work
 
