@@ -61,6 +61,8 @@ Daily hill-climbing loop over product-detail-page copy on live stores: `observe 
 ## Talks
 
 - **[Building Your Team's Context Graph](https://github.com/hardiktiwari/building-your-teams-context-graph)** — delivered at SAP, published as an interactive deck.
+- **[Evals for long-horizon LLM agents for accounting domain] - Maryland Product Symposium 2026 · October 22, 2026
+
 
 ## Writing
 
