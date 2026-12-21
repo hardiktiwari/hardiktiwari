@@ -50,7 +50,7 @@ Daily hill-climbing loop over product-detail-page copy on live stores: `observe 
 
 | System | Org | Technique | Result |
 |---|---|---|---|
-| Year-end close and books-to-tax automation | Intuit | Long-horizon LLM agents with human-in-the-loop; offline evaluation against historical filings | Tax prep time reduced **99.6%** (5 days → 30 min) |
+| Year-end Tax prep agents | Intuit | Long-horizon LLM agents with human-in-the-loop; offline evaluation against historical filings | Tax prep time reduced **99.6%** (5 days → 30 min) |
 | Tax Savings agent | Intuit | Agent-first, always-on SMB tax planning | Unlocked **$5B+ TAM** |
 | Expert matchmaking service | QuickBooks Live | Contextual-bandit policy over expert–customer pairing | **+10 pts NPS**, +1pp 90-day retention |
 | NLP extraction and classification | DRAUP | Human-in-loop labeling workflows and model evals | **+50% model accuracy**, +30% deployment efficiency |
